@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#fffdf7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#20211e" media="(prefers-color-scheme: dark)">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+  <title>Приглашение в Такт</title>
+  <meta name="description" content="Откройте личный чат в Такте или установите приложение для Android.">
+  <link rel="icon" href="./mark.svg">
+  <link rel="stylesheet" href="./invite.css">
+  <script defer src="./invite.js"></script>
+</head>
+<body>
+  <main>
+    <header><img src="./mark.svg" width="42" height="42" alt="">Такт</header>
+    <section aria-labelledby="title">
+      <h1 id="title">Приглашение в Такт</h1>
+      <p id="lead">Установите приложение, затем вернитесь к приглашению в сообщении.</p>
+      <details id="identity" hidden>
+        <summary>Адрес собеседника <span id="short"></span></summary>
+        <code id="key" dir="ltr"></code>
+        <p>Сверьте этот открытый адрес с отправителем по знакомому каналу связи.</p>
+      </details>
+      <div id="actions">
+        <a class="button fill" id="download" href="https://github.com/dmovak/dmovak.github.io/releases/latest/download/Takt-Android.apk" rel="noreferrer noopener">
+          <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v2a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3v-2"/></svg>
+          <span>Скачать Такт для Android</span>
+        </a>
+        <a class="button pale" id="open" hidden>Открыть чат в Такте <span aria-hidden="true">↗</span></a>
+      </div>
+      <p id="status" role="status" aria-live="polite"></p>
+    </section>
+    <section class="steps" aria-labelledby="how">
+      <h2 id="how">Если Такт ещё не установлен</h2>
+      <ol>
+        <li>Скачайте и откройте <b>Takt-Android.apk</b>. Подтвердите установку в Android.</li>
+        <li>Вернитесь в сообщение и нажмите на приглашение ещё раз. Или выберите «Открыть чат в Такте» на этой странице.</li>
+        <li>Сверьте адрес и выберите псевдоним. Когда вы начнёте чат, собеседник получит запрос на переписку.</li>
+      </ol>
+      <div id="backup" hidden>
+        <button id="copy" type="button">Скопировать приглашение</button>
+        <p>Открываете Такт из установщика? Скопируйте ссылку здесь, затем на первом экране Такта нажмите «Вставить приглашение».</p>
+        <input id="manual" readonly hidden aria-label="Ссылка на приглашение">
+      </div>
+      <noscript>Для кнопки открытия включите JavaScript или скопируйте ссылку из сообщения и вставьте её в Такт.</noscript>
+    </section>
+    <details class="help">
+      <summary>Android спрашивает разрешение на установку</summary>
+      <p>Это подписанная сборка вне Google Play. Проверьте, что скачиваете файл из выпуска dmovak/dmovak.github.io на GitHub. Если доверяете источнику, разрешите установку для этого браузера в настройках Android. После установки разрешение можно отключить.</p>
+    </details>
+    <footer>
+      <span>Android 9 и новее · arm64</span>
+      <a href="https://github.com/dmovak/dmovak.github.io/releases/latest" rel="noreferrer noopener">Версия и SHA-256</a>
+    </footer>
+  </main>
+</body>
+</html>
