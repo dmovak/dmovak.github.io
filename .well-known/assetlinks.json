@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "org.takt.trial",
+    "sha256_cert_fingerprints": [
+      "D3:2A:5B:20:69:EB:17:C2:2A:AA:37:3E:FD:7E:DD:E1:90:42:35:E3:5C:43:1E:54:F0:62:77:96:CF:C4:61:6F"
+    ]
+  }
+}]
