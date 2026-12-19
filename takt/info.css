@@ -1,3 +1,4 @@
+@import url("./fonts.css");
 :root {
   color-scheme:light dark;
   --paper:#fffdf7; --ink:#282c25; --soft:#e7eddd; --rule:#dcded1;
@@ -37,3 +38,10 @@ footer {border-top:1px solid var(--rule); margin:44px 0 16px}
 #gmail h2 {color:var(--accent)}
 code {font-size:.94em; overflow-wrap:anywhere}
 @media(max-width:500px) {body{font-size:16px} header,footer{padding:16px 0} nav{gap:8px 16px} h1{font-size:30px}}
+body{font-family:Manrope,Arial,sans-serif}
+main{max-width:840px}
+header .brand{letter-spacing:-.045em;font-weight:760}
+h1,h2{letter-spacing:-.046em}
+h1{font-size:clamp(34px,6.1vw,52px)}
+h2{font-weight:660}
+@media(prefers-color-scheme:light){:root{--paper:#fffcf4;--ink:#172f26;--accent:#1d4233;--secondary:#43554a}}
