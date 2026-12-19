@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none" stroke="#8ea88a" stroke-opacity=".4" stroke-width="1">
+<defs>
+  <path id="c" d="M-230 195C230 260 -40 40 235 5S332 -135 392 -245M280 855C268 490 540 561 512 402S525 235 810 194"/>
+  <g id="cluster"><use href="#c"/><use href="#c" x="9" y="13"/><use href="#c" x="18" y="26"/><use href="#c" x="27" y="39"/></g>
+</defs>
+<use href="#cluster"/><use href="#cluster" x="-36" y="-52"/><use href="#cluster" x="-72" y="-104"/><use href="#cluster" x="36" y="52"/><use href="#cluster" x="72" y="104"/>
+</svg>

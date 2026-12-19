@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#f9f2de">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Takt — messaging and email for Android and Linux</title>
+<meta name="description" content="Bring Telegram, WhatsApp, texts and email from the same person into one conversation. Search across accounts and choose where to reply.">
+<link rel="canonical" href="https://dmovak.github.io/takt/en.html">
+<link rel="alternate" hreflang="ru" href="https://dmovak.github.io/takt/about.html">
+<link rel="alternate" hreflang="en" href="https://dmovak.github.io/takt/en.html">
+<link rel="alternate" hreflang="x-default" href="https://dmovak.github.io/takt/about.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Takt — one person, one chat">
+<meta property="og:description" content="Telegram, WhatsApp, email and texts in one conversation. You choose where to reply.">
+<meta property="og:url" content="https://dmovak.github.io/takt/en.html">
+<meta property="og:image" content="https://dmovak.github.io/takt/assets/takt-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Making plans for a trip to the lake in Takt">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="./mark.svg">
+<link rel="preload" href="./assets/dolomites.webp" as="image">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+  <symbol id="syncopa" viewBox="10 18 94 80"><path fill="currentColor" stroke="none" d="M12 65C25 61 31 49 37 36C42 25 50 21 63 22C57 29 54 37 50 48C44 67 32 79 12 79ZM40 82C54 77 60 58 66 44C73 28 84 22 101 24L96 37C88 40 85 53 80 65C73 84 59 94 39 95Z"/></symbol>
+  <symbol id="android" viewBox="0 0 24 24"><path d="M6.2 8 4.1 4.2M17.8 8l2.1-3.8" stroke-width="1.65"/><path stroke="none" fill="currentColor" fill-rule="evenodd" d="M.3 18.8C.5 11.9 5.5 6.9 12 6.9s11.5 5 11.7 11.9ZM6.6 12.5a1.15 1.15 0 1 0 0 2.3 1.15 1.15 0 1 0 0-2.3m10.8 0a1.15 1.15 0 1 0 0 2.3 1.15 1.15 0 1 0 0-2.3"/></symbol>
+  <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.3" ry="9.5"/><path d="M3 12h18"/></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></symbol>
+  <symbol id="download-icon" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></symbol>
+  <symbol id="diagonal" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="back" viewBox="0 0 24 24"><path d="M4 12h16M11 5l-7 7 7 7"/></symbol>
+  <symbol id="more" viewBox="0 0 24 24"><g fill="currentColor" stroke="none"><circle cx="12" cy="5" r="1.75"/><circle cx="12" cy="12" r="1.75"/><circle cx="12" cy="19" r="1.75"/></g></symbol>
+  <symbol id="telegram" viewBox="0 0 24 24"><circle fill="#2aabee" cx="12" cy="12" r="12"/><path fill="#fff" d="M4.8 11.3c4.8-2.1 8-3.5 9.6-4.1 4.5-1.9 5-2.2 4.7-.5-.4 2.9-1.3 8.2-1.7 10.3-.4 2.1-1.1 2.1-2.4 1.2l-4-2.7c-1.1-.7-.5-1.1.1-1.7.7-.7 3.7-3.4 4.2-4 .3-.3.2-.6-.3-.3l-6.2 4.1c-.6.4-1.3.4-2.4 0l-1.9-.6c-1.4-.4-1.4-1 .3-1.7Z"/></symbol>
+  <symbol id="whatsapp" viewBox="0 0 24 24"><circle fill="#24c86b" cx="12" cy="12" r="12"/><path fill="#fff" d="M4 20.3 5.1 16a8 8 0 1 1 3 3.1Zm4.4-2.7.5.3a6.7 6.7 0 1 0-2.5-2.5l.3.5-.7 2.5ZM9.6 8c.4 0 .5.4.7.9l.6 1.4c.2.5-.4 1-.8 1.4-.4.5 1.4 2.5 3 3 .4.1.9-.8 1.2-1.1.3-.4.5-.3 1-.1l1.5.8c.6.3.1 1.9-.7 2.2-2.5 1.2-6.4-2-7.7-4.5C7.1 10 8 8 9 8Z"/></symbol>
+  <symbol id="gmail-icon" viewBox="0 0 24 24"><path fill="#4285f4" d="M1 6.3 5.5 10v10H2.8A1.8 1.8 0 0 1 1 18.2Z"/><path fill="#34a853" d="M23 6.3 18.5 10v10h2.7a1.8 1.8 0 0 0 1.8-1.8Z"/><path fill="#ea4335" d="M5.5 5.2 12 10l6.5-4.8v5.6L12 15.6l-6.5-4.8Z"/><path fill="#c5221f" d="M1 7.4V6.2Q1.1 2 4.8 4.7l.7.5v5.6Z"/><path fill="#fbbc04" d="M23 7.4V6.2q-.1-4.2-3.8-1.5l-.7.5v5.6Z"/></symbol>
+  <symbol id="send" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" stroke="none" d="M2.6 3.8q-.4-1.5 1.2-.9l18 8.2q1.7.9 0 1.8l-18 8.2q-1.6.6-1.2-.9L4 13.4 15 12 4 10.6Z"/></symbol>
+  <symbol id="smile" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M8.1 14a4.6 4.6 0 0 0 7.8 0M9 9.5v.3m6-.3v.3"/></symbol>
+  <symbol id="ticks" viewBox="0 0 24 24"><path d="m2 13 4 4L15 7m-4.5 8.3L13 17 22 7"/></symbol>
+  <symbol id="status" viewBox="0 0 54 16"><g stroke="none" fill="currentColor"><path d="M0 5q8-7 16 0L8 14ZM18 14h12V2Z"/><rect x="36" y="3" width="16" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect x="37.5" y="4.5" width="11" height="7" rx="1"/><path d="M53 6h1v4h-1Z"/></g></symbol>
+  <symbol id="clip" viewBox="0 0 24 24"><path d="m8 12 7.6-7.6a3.5 3.5 0 0 1 5 5L10.5 19.5a5 5 0 0 1-7-7L14 2m-7 13 9.5-9.5a1.5 1.5 0 1 1 2.1 2.1l-10 10"/></symbol>
+  <symbol id="file" viewBox="0 0 24 24"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2ZM13 2v6h6M8 13h7m-7 4h4"/></symbol>
+  <symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7.25"/><path d="m15 15 6 6"/></symbol>
+  <symbol id="switch" viewBox="0 0 24 24"><path d="M3 7h18l-5-5M21 17H3l5 5"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5 11-11" stroke-width="2.3"/></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+  <symbol id="menu" viewBox="0 0 24 24"><path d="M2 8h20M2 16h20"/></symbol>
+</svg>
+
+<a class="skip" href="#content">Skip to content</a>
+<main id="content">
+<section class="hero" id="top" aria-labelledby="headline">
+<header class="wrap mast">
+  <a class="brand" href="#top"><svg class="icon syncopa" aria-hidden="true"><use href="#syncopa"/></svg>Takt</a>
+  <nav aria-label="Main navigation">
+    <a href="#features">Features</a>
+    <a href="./privacy-en.html">Privacy</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+  <div class="nav-tools">
+    <div class="lang"><svg class="icon globe" aria-hidden="true"><use href="#globe"/></svg><a href="./about.html" lang="ru" hreflang="ru" aria-label="Русский">RU</a><span>/</span><b>EN</b></div>
+    <a href="#download" class="button small">Download <svg class="icon download-icon" aria-hidden="true"><use href="#download-icon"/></svg></a>
+  </div>
+</header>
+<div class="wrap intro">
+  <div class="pitch">
+    <h1 id="headline">One person.<br><em>One chat.</em></h1>
+    <p>Takt brings Telegram, WhatsApp, email and texts from the same person into one conversation. You choose where to reply.</p>
+    <div class="actions">
+      <a href="https://github.com/dmovak/dmovak.github.io/releases/latest/download/Takt-Android.apk" class="button primary" type="application/vnd.android.package-archive"><svg class="icon android" aria-hidden="true"><use href="#android"/></svg>Download for Android</a>
+      <a href="#features" class="button ghost">See how it works <svg class="icon down" aria-hidden="true"><use href="#down"/></svg></a>
+    </div>
+  </div>
+  <figure class="product" role="img" aria-label="An example in Takt. Anna suggests a lake trip on Telegram, emails the tickets and makes plans to meet on WhatsApp.">
+    <div class="phone" aria-hidden="true">
+      <div class="screen">
+        <div class="status">9:41<i></i><svg class="icon status" aria-hidden="true"><use href="#status"/></svg></div>
+        <div class="contact"><svg class="icon back" aria-hidden="true"><use href="#back"/></svg><img src="./assets/anna.webp" width="44" height="44" alt=""><div><strong>Anna Sokolova</strong><small>All conversations</small></div><svg class="icon more" aria-hidden="true"><use href="#more"/></svg></div>
+        <div class="chat">
+          <div class="day">Today</div>
+          <div class="bubble picture">
+            <div class="service"><svg class="icon telegram" aria-hidden="true"><use href="#telegram"/></svg> Telegram <time>09:12</time></div>
+            <img src="./assets/lake.webp" width="620" height="349" alt="">
+            <span>Fancy a weekend here?</span>
+          </div>
+          <div class="bubble own">
+            <div class="service"><svg class="icon telegram" aria-hidden="true"><use href="#telegram"/></svg> Telegram <time>09:14</time><svg class="icon ticks" aria-hidden="true"><use href="#ticks"/></svg></div>
+            Yes! Can we rent a boat?
+          </div>
+          <div class="bubble letter">
+            <div class="service"><svg class="icon gmail-icon" aria-hidden="true"><use href="#gmail-icon"/></svg> Gmail <time>09:26</time></div>
+            <div class="file"><i><svg class="icon file" aria-hidden="true"><use href="#file"/></svg></i><div><strong>Train tickets</strong><small>Tickets.pdf · 248 KB</small></div></div>
+          </div>
+          <div class="bubble">
+            <div class="service"><svg class="icon whatsapp" aria-hidden="true"><use href="#whatsapp"/></svg> WhatsApp <time>09:38</time></div>
+            Boat’s booked! Meet you<br>at the station at 8?
+          </div>
+        </div>
+        <div class="composer"><div><svg class="icon whatsapp" aria-hidden="true"><use href="#whatsapp"/></svg><svg class="icon chevron" aria-hidden="true"><use href="#chevron"/></svg></div><span>Message…</span><svg class="icon smile" aria-hidden="true"><use href="#smile"/></svg><i><svg class="icon send" aria-hidden="true"><use href="#send"/></svg></i></div>
+        <div class="gesture"></div>
+      </div>
+    </div>
+  </figure>
+</div>
+</section>
+<section class="wrap features" id="features" aria-label="Features">
+  <div class="stories">
+    <h2>Weekend <em>plans</em></h2>
+    <fieldset class="choices">
+      <legend class="visually-hidden">Choose an example</legend>
+      <label><input type="radio" name="story" class="visually-hidden" id="forward" checked><svg class="icon clip" aria-hidden="true"><use href="#clip"/></svg><span><strong>Forward just the tickets</strong><span>The email has two attachments. Pick what to share on Telegram. The email itself and the list of recipients stay in your inbox.</span></span><svg class="icon chevron" aria-hidden="true"><use href="#chevron"/></svg></label>
+      <label><input type="radio" name="story" class="visually-hidden" id="find"><svg class="icon search" aria-hidden="true"><use href="#search"/></svg><span><strong>Find the meeting spot</strong><span>Someone mentioned the station. Takt searches chats, email and texts together. Pick a service to narrow it down.</span></span><svg class="icon chevron" aria-hidden="true"><use href="#chevron"/></svg></label>
+      <label><input type="radio" name="story" class="visually-hidden" id="reply"><svg class="icon switch" aria-hidden="true"><use href="#switch"/></svg><span><strong>Reply in another app</strong><span>You start typing on Telegram just as Anna texts you on WhatsApp. Switch where to send your reply and keep the words you’ve already typed.</span></span><svg class="icon chevron" aria-hidden="true"><use href="#chevron"/></svg></label>
+    </fieldset>
+  </div>
+  <div class="stage">
+    <div class="example attachments">
+      <div class="example-head"><svg class="icon gmail-icon" aria-hidden="true"><use href="#gmail-icon"/></svg><b>Train tickets</b></div>
+      <fieldset>
+        <legend>Which files do you want to forward?</legend>
+        <label class="file"><i><svg class="icon file" aria-hidden="true"><use href="#file"/></svg></i><span><strong>Tickets.pdf</strong><small>248 KB</small></span><input type="checkbox" id="tickets" checked></label>
+        <label class="file"><i><svg class="icon file" aria-hidden="true"><use href="#file"/></svg></i><span><strong>Receipt.pdf</strong><small>64 KB</small></span><input type="checkbox" id="receipt"></label>
+      </fieldset>
+      <div class="preview" aria-live="polite">
+        <div><svg class="icon telegram" aria-hidden="true"><use href="#telegram"/></svg><b>Friends</b> · Telegram</div>
+        <div class="preview-files"><span class="pdf1"><svg class="icon clip" aria-hidden="true"><use href="#clip"/></svg> Tickets.pdf</span><span class="pdf2"><svg class="icon clip" aria-hidden="true"><use href="#clip"/></svg> Receipt.pdf</span><span class="empty">Select at least one file</span></div>
+      </div>
+    </div>
+    <div class="example finding">
+      <div class="query"><svg class="icon search" aria-hidden="true"><use href="#search"/></svg>station</div>
+      <fieldset class="pills">
+        <legend class="visually-hidden">Search in</legend>
+        <label><input type="radio" class="visually-hidden" name="filter" id="all" checked>All</label>
+        <label><input type="radio" class="visually-hidden" name="filter" id="wa">WhatsApp</label>
+        <label><input type="radio" class="visually-hidden" name="filter" id="gm">Gmail</label>
+        <label><input type="radio" class="visually-hidden" name="filter" id="sms">SMS</label>
+      </fieldset>
+      <div aria-live="polite" class="hits">
+        <div class="hit wa"><svg class="icon whatsapp" aria-hidden="true"><use href="#whatsapp"/></svg><div><b>Anna Sokolova</b><span>Meet you at the <mark>station</mark> at 8?</span></div></div>
+        <div class="hit gm"><svg class="icon gmail-icon" aria-hidden="true"><use href="#gmail-icon"/></svg><div><b>Train tickets</b><span>Departs at 08:25 from Central <mark>Station</mark></span></div></div>
+        <div class="hit sms"><i>SMS</i><div><b>Taxi</b><span>Ride to the <mark>station</mark> at 07:30</span></div></div>
+      </div>
+    </div>
+    <div class="example replying">
+      <div class="example-head"><img src="./assets/anna.webp" alt="" width="42" height="42"><b>Anna Sokolova</b></div>
+      <div class="bubble"><div class="service"><svg class="icon whatsapp" aria-hidden="true"><use href="#whatsapp"/></svg> WhatsApp <time>09:38</time></div>Meet you at the station at 8?</div>
+      <fieldset class="pills">
+        <legend>Where should Anna get your reply?</legend>
+        <label><input type="radio" class="visually-hidden" name="route" id="via-tg" checked><svg class="icon telegram" aria-hidden="true"><use href="#telegram"/></svg> Telegram</label>
+        <label><input type="radio" class="visually-hidden" name="route" id="via-wa"><svg class="icon whatsapp" aria-hidden="true"><use href="#whatsapp"/></svg> WhatsApp</label>
+      </fieldset>
+      <div class="draft" aria-live="polite"><span class="via-tg"><svg class="icon telegram" aria-hidden="true"><use href="#telegram"/></svg><span class="visually-hidden">Telegram</span></span><span class="via-wa"><svg class="icon whatsapp" aria-hidden="true"><use href="#whatsapp"/></svg><span class="visually-hidden">WhatsApp</span></span>Main entrance. I’ll bring coffee!</div>
+    </div>
+    <p class="demo-note">This is a demo. Nothing gets sent.</p>
+  </div>
+</section>
+<section class="reading" id="subscriptions">
+  <div class="wrap feed">
+    <div class="story-text">
+      <h2>Channels and newsletters, one <em>feed</em></h2>
+      <p>A local guide posts a trail on Telegram. The weather forecast arrives by email. Read both in Subscriptions and keep your chats for conversations.</p>
+      <p>With your Takt devices linked and the same Telegram account on both, you can pick up a channel on your computer right where you left off on your phone.</p>
+    </div>
+    <figure class="postcard">
+      <div class="post">
+        <div class="byline"><svg class="icon telegram" aria-hidden="true"><use href="#telegram"/></svg> On the trail<small>08:15</small></div>
+        <img loading="lazy" width="620" height="349" src="./assets/lake.webp" alt="A boathouse beneath the mountains">
+        <div class="post-copy"><strong>Two hours around the lake</strong><p>Start at the boathouse. You’ll have the east shore to yourself in the morning.</p></div>
+      </div>
+      <div class="post mini"><div class="byline"><svg class="icon gmail-icon" aria-hidden="true"><use href="#gmail-icon"/></svg> Mountain weather<small>07:40</small></div><b>Saturday, 21 °C. Clear until evening.</b></div>
+    </figure>
+  </div>
+</section>
+<section class="wrap faq" id="faq">
+  <div class="ask" id="support">
+    <h2>Common <em>questions</em></h2>
+    <p>Contact the team</p>
+    <a href="mailto:dmovak@gmail.com">dmovak@gmail.com <svg class="icon diagonal" aria-hidden="true"><use href="#diagonal"/></svg></a>
+  </div>
+  <div class="answers">
+    <details>
+      <summary>How do I see a conversation across apps? <svg class="icon plus" aria-hidden="true"><use href="#plus"/></svg></summary>
+      <p>Connect the services you use. Open a person’s profile and choose the combined conversation view. Takt shows messages from linked chats in order. Select any message to open the original chat or email.</p>
+      <p>A matching name alone won’t link two contacts. Your original chats stay where they are.</p>
+    </details>
+    <details>
+      <summary>Do my friends need Takt too? <svg class="icon plus" aria-hidden="true"><use href="#plus"/></svg></summary>
+      <p>No. Pick the service your friend prefers. A Telegram message arrives in Telegram and an email goes to their inbox. You can also chat directly with other Takt users.</p>
+    </details>
+    <details>
+      <summary>Can I keep email and chats separate? <svg class="icon plus" aria-hidden="true"><use href="#plus"/></svg></summary>
+      <p>Yes. Open a service’s own folder or make a custom folder for the conversations you want. Hide unused folders in settings. Inside an email thread, switch between chat view and full emails.</p>
+    </details>
+    <details id="gmail">
+      <summary>How does Takt use Gmail access? <svg class="icon plus" aria-hidden="true"><use href="#plus"/></svg></summary>
+      <p>Gmail is optional. On Android, go to Settings → Mail → Add email account → Gmail and select a Google account. In KDE Plasma, go to Settings → Accounts → Mail, choose Gmail and sign in with Google in your browser.</p>
+      <p>Takt requests <code>gmail.modify</code> to read and search email, open attachments, send messages and replies, change read status and labels, archive and restore messages, and move them to and from Trash. Takt uses your email address to tell accounts apart.</p>
+      <p>When you forward content, the receiving service gets what you select. If you approve publication on Telegraph, anyone with the link can read the article.</p>
+      <p><a href="./privacy-en.html#gmail">Google data</a> · <a href="./privacy-en.html#remove">Disconnect and delete data</a> · <a href="https://myaccount.google.com/connections">Revoke access at Google</a></p>
+    </details>
+    <details>
+      <summary>How are WhatsApp messages and texts handled? <svg class="icon plus" aria-hidden="true"><use href="#plus"/></svg></summary>
+      <p>With a cloud connection to WhatsApp on Android, the Takt server becomes a linked device. It can decrypt messages and attachments for that connection.</p>
+      <p>You can enable SMS on Android. With SMS fallback on, a direct message to a Telegram or WhatsApp contact may go through your carrier if the connection drops. Carrier charges may apply. SMS has no end-to-end encryption. You can turn fallback off in SMS settings.</p>
+      <p><a href="./privacy-en.html#whatsapp">How cloud linking works</a></p>
+    </details>
+    <details>
+      <summary>Can I use Takt on my computer? <svg class="icon plus" aria-hidden="true"><use href="#plus"/></svg></summary>
+      <p>Takt for Fedora with KDE Plasma is in private testing. To ask about joining, <a href="mailto:dmovak@gmail.com?subject=Takt%20Desktop%20%2F%20Fedora">email the team</a>.</p>
+    </details>
+  </div>
+</section>
+<section class="night" id="download">
+  <div class="wrap">
+    <h2>Download Takt</h2>
+    <p>Pilot build for Android 9 and later, arm64.<br>Install the APK outside Google Play.</p>
+    <div class="actions">
+      <a class="button primary" href="https://github.com/dmovak/dmovak.github.io/releases/latest/download/Takt-Android.apk" type="application/vnd.android.package-archive"><svg class="icon android" aria-hidden="true"><use href="#android"/></svg>Download APK</a>
+      <a class="release" href="https://github.com/dmovak/dmovak.github.io/releases/latest">Release and SHA-256 <svg class="icon diagonal" aria-hidden="true"><use href="#diagonal"/></svg></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap foot">
+    <a class="brand" href="#top"><svg class="icon syncopa" aria-hidden="true"><use href="#syncopa"/></svg>Takt</a>
+    <a href="https://dmovak.github.io/takt/privacy-en.html">Privacy policy</a>
+    <a href="mailto:dmovak@gmail.com">Support</a>
+    <a href="./about.html" lang="ru" hreflang="ru"><svg class="icon globe" aria-hidden="true"><use href="#globe"/></svg> Русский</a>
+  </div>
+</footer>
+
+</body>
+</html>
